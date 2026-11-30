@@ -29,6 +29,11 @@ class ColumnIterator {
     int& operator*()const{
         return *ptr;
     }
+    ColumnIterator operator++(int){
+        ColumnIterator temp=*this;
+        ptr=ptr+cols;
+        return temp;
+    }
 };
 
 // 2. Clase StackMatrix Principal
